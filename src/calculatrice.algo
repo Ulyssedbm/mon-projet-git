@@ -1,0 +1,29 @@
+﻿Algorithme CalculatriceRapide
+Variables :
+    a, b : Réel
+    op : Chaîne
+    res : Réel ou Chaîne
+Début
+    Afficher("Entrez le premier nombre :")
+    Lire(a)
+    Afficher("Choisissez l'opération (+, -, *, /) :")
+    Lire(op)
+    Afficher("Entrez le deuxième nombre :")
+    Lire(b)
+
+    Selon op faire
+        "+" : res <- a + b
+        "-" : res <- a - b
+        "*" : res <- a * b
+        "/" :
+            Si b <> 0 alors
+                res <- a / b
+            Sinon
+                res <- "Division par 0 impossible"
+            FinSi
+        Sinon :
+            res <- "Opération invalide"
+    FinSelon
+
+    Afficher("Résultat : ", res)
+Fin
