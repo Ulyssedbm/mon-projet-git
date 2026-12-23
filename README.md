@@ -12,3 +12,7 @@ Permettre d'effectuer des opérations de base (addition, soustraction, multiplic
 
 ## Technologies utilisées
 - HTML5, CSS3, JavaScript, Git et GitHub
+
+## Ouvrir et exécuter
+- Application : ouvrir index.html dans un navigateur.
+- Algorithme : ouvrir src/calculatrice.algo avec un éditeur de texte.
